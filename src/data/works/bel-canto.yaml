@@ -1,0 +1,16 @@
+work_type: book
+title: Bel Canto
+orig_lang: en
+year: 2001
+creators: [patchett-ann]
+callno: EF-PAT-2001-BELC
+subjects: [light-and-heavy]
+expressions:
+  - lang: en
+    title: Bel Canto
+    mine: true
+readings:
+  - date: "2026-11-14"
+rating: 8
+status: read
+neodb_uuid: 0eqNwf2cqt4inkoINojk2r

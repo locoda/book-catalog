@@ -1,0 +1,12 @@
+name: Kim Cho-rong
+sort: Kim, Cho-rong
+gender: female
+forms:
+- script: ko
+  value: 김초롱
+- script: ko-Latn
+  value: Kim Cho-rong
+- script: zh-Hans
+  value: 金初珑
+- script: zh-Hant
+  value: 金初瓏

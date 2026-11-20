@@ -1,0 +1,19 @@
+work_type: book
+title: 제가 참사 생존자인가요
+orig_lang: ko
+year: 2023
+creators: [kim-chorong]
+callno: ON-KIM-2023-JEGA
+subjects: [on-the-couch]
+expressions:
+  - lang: ko
+    title: 제가 참사 생존자인가요
+  - lang: zh-Hans
+    title: 我是幸存者吗？
+    translator: 余思祺
+    mine: true
+readings:
+  - date: "2026-11-14"
+rating: 10
+status: read
+neodb_uuid: 0ETudD0DZZ0Tif3aL4IYlI
