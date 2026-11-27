@@ -1,0 +1,19 @@
+work_type: book
+title: Vạn sắc hư vô
+orig_lang: vi
+year: 2022
+creators: [nguyen-khac-ngan-vi]
+callno: OF-NGU-2022-VANS
+subjects: [living-with-loss, off-script, unnamed, wilderness]
+expressions:
+  - lang: vi
+    title: Vạn sắc hư vô
+  - lang: zh-Hans
+    title: 万色虚无
+    translator: 游悠
+    mine: true
+readings:
+  - date: "2026-11-23"
+rating: 8
+status: read
+neodb_uuid: 1a3hVjI5n890S3NQjNOCwT
