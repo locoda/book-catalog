@@ -1,0 +1,9 @@
+name: Shino Sakuragi
+sort: Sakuragi, Shino
+gender: female
+forms:
+- {script: ja, value: 桜木紫乃}
+- {script: ja-kana, value: さくらぎ しの}
+- {script: romaji, value: Sakuragi Shino}
+- {script: zh-Hant, value: 櫻木紫乃}
+- {script: zh-Hans, value: 樱木紫乃}
