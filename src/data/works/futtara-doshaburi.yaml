@@ -14,7 +14,9 @@ expressions:
 readings:
   - date: '2025-01-19'
     edition: ebook
-rating: 8
+  - date: '2026-12-26'
+    edition: ebook
+rating: 10
 status: read
 confirmed: true
 neodb_uuid: 4AGJEsVwhQqGkKiw9SSoKg

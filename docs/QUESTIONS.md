@@ -2,6 +2,8 @@
 
 ## 词表提案
 
+- [music-against-the-night] 音乐/艺术题材文学小说无贴合词：Yiyun Li《Music Against the Night》（2026）以音乐家生涯与艺术对抗死亡/黑夜为主题，28 词中「观看之道」限于视觉艺术、「非人尺度」「概念急救箱」均不合。如馆长常读此类，可考虑提案新词；本批先留空。
+
 （原提案已被 v0.6 词表扩充和 v0.7 词表 v2 改版先后取代，历史内容删除。新提案请继续记在本节。）
 
 ## 词表 v2 迁移疑点（2026-07-10，v0.7 批量重标时产生）
@@ -168,3 +170,10 @@
 ### 2026-10-22 周度编目疑点
 - ~~[in-za-megachachi] expressions: NeoDB 标记的版本为日文原版（日本経済新聞出版，2025-09-01，ISBN 9784296121045），mine 版本 lang=ja，不在 CATALOGING §2 封闭集（zh-Hans / zh-Hant / en）内，迁入会触发 validate E6 并阻断构建。按 §9「不带病迁入」，本轮已完成其余编目（year 2025、creators [asai-ryo]、callno JF-ASA-2025-INZA）但留存草稿区待补，请馆长确认实际阅读语言：日文原版 / 机器翻译简中 / 民间中文译本（参考 [rakuen]、[sarome-no-dantoudai] 先例）。~~ 已解决：馆长 2026-10-22 确认读的是**机器翻译简中**（非日文原版），mine 已按 [sarome-no-dantoudai] 先例标在 zh-Hans 版本（题名直译「在巨型教会」，无官方中译题名），不设 translator，ja 原版保留为对照，机翻形态记入「机翻/民间译本阅读（mine 标注）」节，已迁入正式目录。
 - [in-za-megachachi] subjects: 空。粉丝经济 / 饭圈热狂题材，现有受控词表无明显贴合词，宁缺毋滥留空；是否需要词表提案请馆长裁决。
+
+### 2026-12-31 周度编目疑点
+- [merou-rein-ue] / [merou-rein-shita]（草稿区，未迁入）一穂ミチ『メロウレイン』完全版 上下（新書館ディアプラス文庫，2025-01-10，ISBN 9784403526183 / 9784403526190；原作单行本『メロウレイン』新書館 2018-10-27，ISBN 978-4-403-22124-8，据 ja.wikipedia 書誌情報与新書館刊行记录互证，year 已按 2018 著录）：mine 版本 lang 写 TODO 留草稿——实际阅读形态未确认（日文原版直读 / 机翻简中 / 民间译本），按 [rakuen]、[in-za-megachachi] 先例需馆长确认后才定 mine 的 lang 与题名形态，不猜。另：完全版上下两卷是按一本 work（两条 readings）还是上下各一本 work，亦请馆长裁决（NeoDB 是两个条目、馆长分开评分：上 2026-12-27 评 8 分、下 2026-12-28 评 8 分）。草稿暂拟 subjects [flutter]，一并请复核。附带：NeoDB 上巻条目 credits 把「一穗三千」误列为 author，已忽略，只取一穂ミチ。
+- [music-against-the-night] subjects: 空。Yiyun Li 音乐家题材文学小说（FSG 2026），现有 28 词无明显贴合者，宁缺毋滥留空，是否提案新词请馆长裁决（见「词表提案」节）。
+- [futtara-doshaburi] 重读合并：NeoDB 2026-12-26 重读标记（评 10 分，评语明言「2026年末的重读」），已按 VERIFICATION §2 合并进既有记录——readings 追加 2026-12-26（ebook），rating 按 NeoDB 当前标记值由 8 更新为 10；标识符未动（confirmed 记录）。草稿已删除。
+- [naito-gaden] 重读合并：NeoDB 2026-12-27 重读标记（评 10 分），readings 追加 2026-12-27（ebook），rating 不变；标识符未动（confirmed 记录）。草稿已删除。
+- [red-white-royal-blue-mcq] 本周 NeoDB 标记的条目实为独立别册新作 *Red, White & Royal Blue: The Private Correspondence*（Casey McQuiston，St. Martin's Press，2026-12-01，ISBN 9781250481801，Macmillan 官方页确认题名与日期），不是 2019 年原作的重读，已按新 work 编目；slug 与既有 red-white-royal-blue 冲突，按 §5 追加著者号作 red-white-royal-blue-mcq；callno EF-MCQ-2026-REDW。规范题名按 §2 不含副标题，完整题名（含副标题）记在 expression。
